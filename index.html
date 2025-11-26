@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tebak Angka</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="box">
+    <h2>Tebak Angka (1–100)</h2>
+    <input type="number" id="guess" placeholder="Masukkan tebakan...">
+    <button id="btn">Tebak</button>
+    <p id="result"></p>
+  </div>
+
+  <!-- Suara tepuk tangan -->
+  <audio id="clapSound" src="clapsound.mp3"></audio>
+
+  <!-- Canvas confetti -->
+  <canvas id="confetti"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
